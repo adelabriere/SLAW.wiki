@@ -20,9 +20,9 @@ The mzML files that you want to process all need to be stored in the same folder
 4. Create an empty directory in which you want to store the output of the processing. For a demonstration from scratch, this folder should contain only the mzML files and the summary.csv files.
 
 5. Generate a parameters file. The workflow can be run using the following command line:
-`
+```
 docker run -v INPUT_DIR:/input -v OUTPUT_DIR:/output -e NCORES=2 -e MEMORY=2 adelabriere/slaw:crunch
-`
+```
 
 
 
