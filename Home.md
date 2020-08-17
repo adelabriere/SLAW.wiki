@@ -1,8 +1,9 @@
 Welcome to LCMSprocessing workflow wiki!
 ***
 
-
 The LCMS processing workflow is a containerized LC-MS processing workflow designed for efficient processing of large-scale metabolomics data. It also reduce the processing initialization fo the data in the data. This workflow can pass quickly from a set of mzML file to a set of processing 
+
+[[https://github.com/adelabriere/SLAW/master/figures/workflow.jpg]]
 
 For a quick hand-on tutorial go on this page
 
