@@ -1,9 +1,9 @@
 To quickly process some LC-MS you need to accomplish the following steps.
 
 1. First setup the last version of the workflow  
- 1. If necessary install docker [(here)](https://www.docker.com/get-started)
- 2. Once docker is installed open the terminal on mac and Linux or the Powershell (Not the ISE powershell)
- 3. Pull the workflow from the DockerHub docker pull `adelabriere/lcms_workflow_zamboni:stable`
+    1. If necessary install docker [(here)](https://www.docker.com/get-started)
+    2. Once docker is installed open the terminal on mac and Linux or the Powershell (Not the ISE powershell)
+    3. Pull the workflow from the DockerHub docker pull `adelabriere/lcms_workflow_zamboni:stable`
 
 Select some data to analyze, or pick the one provided [here](https://github.com/adelabriere/SLAW/tree/master/test/mzML)
 
