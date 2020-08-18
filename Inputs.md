@@ -1,5 +1,3 @@
-#### Inputs
-
 All the inputs of SLAW should be given in a single _input_ folder.
 
 SLAW recommended inputs format is mzML. SLAW input files may be split across 4 different classes:
@@ -9,6 +7,6 @@ SLAW recommended inputs format is mzML. SLAW input files may be split across 4 d
 * __MS2__: Samples which includes MS2 spectra but on which MS1 peakpicking should not be performed. These MS2 spectra will be mapped to the feature after alignment.
 * __samples__: All the other samples, if they include MS2 spectra these spectra will also be extracted. While all the samples can have different concentration of samples, they should potentially 
 
-The recommended way to provide these input to SLAW is by supplying a _summary.csv_ table which should include 2 columns, path, and types. The path should include the path to the samples. 
+The recommended way to provide these input to SLAW is by supplying a _summary.csv_ table which should include 2 columns, path, and types. Only the basename to the sample will be considered, eg if ou part is (C:/some/path/to/sample1.mzML) only the sample1.mzML part will be matched against the filename.
 
 
