@@ -3,7 +3,7 @@ To quickly process some LC-MS you need to accomplish the following steps.
 1. First setup the last version of the workflow  
     1. If necessary install docker [(here)](https://www.docker.com/get-started)
     2. Once docker is installed open the terminal on mac and Linux or the Powershell (Not the ISE powershell)
-    3. Pull the workflow from the DockerHub `docker pull adelabriere/lcms_workflow_zamboni:stable`
+    3. Pull the workflow from the DockerHub `docker pull adelabriere/slaw:stable`
 
 2. Pick your demo data, some demo data are provided here (https://github.com/adelabriere/SLAW/tree/master/test/mzML). If you want to pick your own data, go to step 3. If not you can jump to step 4.
 
@@ -21,14 +21,21 @@ The mzML files that you want to process all need to be stored in the same folder
 
 5. Generate a parameters file. The workflow can be run using the following command line:
 ```
-docker run -v INPUT_DIR:/input -v OUTPUT_DIR:/output -e NCORES=2 -e MEMORY=2 adelabriere/slaw:crunch
+docker run -v $INPUT_DIR$:/input -v $OUTPUT_DIR$:/output adelabriere/slaw:stable
 ```
+with $INPUT_DIR$ the folder containing the .mzML file and $OUTPUT_DIR$ the folder for the output of the dataset. A file named parameters.txt file shoudl be generated in $OUTPUT_DIR$/parameters.txt. It is a valid yaml file which can be opened with a text editor.
 
+6. Tune the parameters. While the workflow include parameters optimization, it is not turned on by default. The most important parameters is the peakwidth. If you want to run the parameters you want to set the `value` of parameters `optimization/need_optimization` to `true` and tune the `range` value of the parameters you need to optimize.
 
+7. Run the computation to do so simply rerun the command of step 5 but with the parameters.txt diles present:
+```
+docker run -v $INPUT_DIR$:/input -v $OUTPUT_DIR$:/output adelabriere/slaw:stable
+```
+8. The most interesting output of SLAW is dropped into subfolders the $OUTPUT_DIR$ directory.
+* _datamatrices_ contains three flavors of datamatrices:
+    * _datamatrix****.csv_: The aligned peaktable containing the MS1 quantification information aswell as some diagnosis metrics, and the link with the MS2 feature if present.
+    * _annotated****full.csv_: A table similar to the first one, but with the isotopes and adducts annotated.
+    * _annotated****reduced.csv_: A table containing only one line by adduct group.
+* _fused_mgf_ contains the consensus MS2 output as an mgf.
 
-Your .mzML files need to be split into two classes depending on the information that you want to extract:
-* featureMS: these files will go through the classical peakpicking/alignment/ compoundization in the data. The MS-MS spectra which can be mapped to chromatographic features will be extracted.
-* MS2: Files containing MS-MS spectra for the same features than featureMS. Only the MS2 information will be extracted from these files and they will be mapped back on to the features after ther featureMS folder has been processed.
-
-Then put the featureMS files in a folder using the majority of the data.
-
+$OUTPUT_DIR$/datamatrices and in $OUTPUT_DIR$/fused_mgf.mgf
