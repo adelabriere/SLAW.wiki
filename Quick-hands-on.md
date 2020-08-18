@@ -37,5 +37,3 @@ docker run -v $INPUT_DIR$:/input -v $OUTPUT_DIR$:/output adelabriere/slaw:stable
     * _annotated****full.csv_: A table similar to the first one, but with the isotopes and adducts annotated.
     * _annotated****reduced.csv_: A table containing only one line by adduct group.
 * _fused_mgf_ contains the consensus MS2 output as an mgf.
-
-$OUTPUT_DIR$/datamatrices and in $OUTPUT_DIR$/fused_mgf.mgf
