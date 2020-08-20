@@ -5,15 +5,15 @@ The LCMS processing workflow is a containerized LC-MS processing workflow design
 
 [[images/workflow.jpg | width=500px]]
 
-For a quick hand-on tutorial go on this page
+For a quick hand-on tutorial go [here](https://github.com/adelabriere/SLAW/wiki/Quick-hands-on)
 
-For a detailed description of the algorithm and softwares used in the different steps.
+For a detailed description of the algorithm and softwares used in the different steps go, on the different pages:
 
-If you are a member of the Sauer/Zamboni/Zampieri lab some supplementary informations about the specific setup in the lab can be found here.
+If you are a member of the Sauer/Zamboni/Zampieri lab some supplementary informations about the specific setup in the lab can be found here (TO COME).
 
-Please report any issues of processing in a specific issue
+Please report any issues of processing in the issues section.
 
-Best,
+Good processing,
 Alexis
 
 ***
