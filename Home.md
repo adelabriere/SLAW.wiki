@@ -16,9 +16,10 @@ For a detailed description of the algorithm and softwares used in the different 
 * [Alignement](https://github.com/adelabriere/SLAW/wiki/Alignment)
 * [Filtering](https://github.com/adelabriere/SLAW/wiki/Filtering)
 * [Ion annotation](https://github.com/adelabriere/SLAW/wiki/Ion-annotation)
+
 If you are a member of the Sauer/Zamboni/Zampieri lab some supplementary informations about the specific setup in the lab can be found here (TO COME).
 
-Please report any issues of processing in the issues section.
+Please report any issues of processing in the [issue ection](https://github.com/adelabriere/SLAW/issues)
 
 Good processing,
 Alexis
