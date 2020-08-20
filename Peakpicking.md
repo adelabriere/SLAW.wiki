@@ -4,9 +4,7 @@ Peakpicking in SLAW is done using three different algorithms, one is the rest of
 
 Both peak picking includes two main steps, the construction of mass traces which detect peaks with a close mass in consecutive scans (traces_constructions section in _parameters.txt_) and chromatograms deconvolutions which detect chromatographic peaks along the mass traces (peaks_deconvolution section in _parameters.txt_). A lot of parameters are conceptually similar between the three algorithms. 
 
-As peakpicking algorithm typically includes a lot of parameters, SLAW includes parameters can be optimized. See 
-
-
+As peakpicking algorithm typically includes a lot of parameters, SLAW includes parameter optimiziation. More details is given in [here](https://github.com/adelabriere/SLAW/wiki/Parameters_optimization)
 
 ### Parameters:
 
