@@ -32,7 +32,7 @@ with $INPUT_DIR$ the folder containing the .mzML file and $OUTPUT_DIR$ the folde
 ```
 docker run -v $INPUT_DIR$:/input -v $OUTPUT_DIR$:/output adelabriere/slaw:stable
 ```
-8. The most interesting output of SLAW is dropped into subfolders the $OUTPUT_DIR$ directory.
+8. __Inspect your output:__ The most interesting output of SLAW is dropped into subfolders the $OUTPUT_DIR$ directory.
 * _datamatrices_ contains three flavors of datamatrices:
     * _datamatrix****.csv_: The aligned peaktable containing the MS1 quantification information aswell as some diagnosis metrics, and the link with the MS2 feature if present.
     * _annotated****full.csv_: A table similar to the first one, but with the isotopes and adducts annotated.
