@@ -1,12 +1,10 @@
 ## Peakpicking
 
-Peakpicking in SLAW is done using two different algorithms, one is the rest of the data  workflow is done using the ADAP peakpicking algorithm (pubs.acs.org/doi/10.1021) implemented in the MZmine2 software and the FeatureFinderMetabo algorithm implemented in openMS. Both have been shown to outperform XCMS. MS2 spectra are also extracted in the dasta
+Peakpicking in SLAW is done using three different algorithms, one is the rest of the data workflow is done using the ADAP peakpicking algorithm (pubs.acs.org/doi/10.1021) implemented in the MZmine2 software, the FeatureFinderMetabo algorithm implemented in openMS and centWave as implemented in XCMS. You can change the selected peakpicking by setting the __peakpicking/algorithm__ to _ADAP_, _openMS_ or _CENTWAVE_
 
-Both peak picking includes two main steps, the construction of mass traces which detect peaks with close mass in consecutives scans (traces_constructions section in _parameters.txt_) and chromatograms deconvolutions which detect chromatographic peaks along the mass traces (peaks_deconvolution section in _parameters.txt_). A lot of parameters are conceptually similar for the two algorithms. 
+Both peak picking includes two main steps, the construction of mass traces which detect peaks with a close mass in consecutive scans (traces_constructions section in _parameters.txt_) and chromatograms deconvolutions which detect chromatographic peaks along the mass traces (peaks_deconvolution section in _parameters.txt_). A lot of parameters are conceptually similar between the three algorithms. 
 
-Empirically during our testing ADAP was outperforming FeatureFinderMetabo notably for peak integration but was considerably slower often between 6-10x times slower. 
-
-As peakpicking algorithm typically includes a lot of parameters, SLAW includes parameters can be optimized in ...
+As peakpicking algorithm typically includes a lot of parameters, SLAW includes parameters can be optimized. See 
 
 
 
@@ -34,3 +32,7 @@ As peakpicking algorithm typically includes a lot of parameters, SLAW includes p
 
 * __peaks_deconvolution/rt_wavelet__:  (_Float_,_Float_). The wavelet range used by the ADAP algorithm.
 * __peaks_deconvolution/coefficient_area_threshold__:  (_Float_). The coefficient area threshold used to filter the peaks.
+
+### XCMS only:
+
+* None
