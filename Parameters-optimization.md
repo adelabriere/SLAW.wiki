@@ -1,5 +1,3 @@
-## Parameters optimization
-
 Parameters optimization in SLAW can be performed using the three peakpicking methods is performed using a response surface optimization method similar to IPO. It uses a derivative-free optimization methods. To allows parameters optimization the __optimization/need_optimization__ following parameters need to be switched from _false_ to _true_.
 
 The optimization procedure optionally include an initial parameters estimation which will provide reasonable parameters range before the actual optimization procedure. To perform  this initial parameters estimation  the argument __optimization/initial_estimation__ should be set to _true_.
