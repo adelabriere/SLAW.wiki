@@ -13,7 +13,7 @@ For a description of the formatting of the input go here:
 For a detailed description of the algorithm and softwares used in the different steps go, on the different pages:
 * [Parameters optimization](https://github.com/adelabriere/SLAW/wiki/Parameters-optimization)
 * [Peakpicking](https://github.com/adelabriere/SLAW/wiki/Peakpicking)
-* [Alignement](https://github.com/adelabriere/SLAW/wiki/Alignment)
+* [Alignement](https://github.com/adelabriere/SLAW/wiki/Alignment-and-retention-time-correction)
 * [Filtering](https://github.com/adelabriere/SLAW/wiki/Filtering)
 * [Ion annotation](https://github.com/adelabriere/SLAW/wiki/Ion-annotation)
 
