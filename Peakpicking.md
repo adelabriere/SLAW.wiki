@@ -1,10 +1,10 @@
 ## Peakpicking
 
-Peakpicking in SLAW is done using three different algorithms, one is the rest of the data workflow is done using the ADAP peakpicking algorithm (pubs.acs.org/doi/10.1021) implemented in the MZmine2 software, the FeatureFinderMetabo algorithm implemented in openMS and centWave as implemented in XCMS. You can change the selected peakpicking by setting the __peakpicking/algorithm__ to _ADAP_, _openMS_ or _CENTWAVE_
+Peakpicking in SLAW is done using three different algorithms, one is the rest of the data workflow is done using the ADAP peakpicking algorithm [(DOI)](https://pubs.acs.org/doi/abs/10.1021/acs.analchem.7b00947) implemented in the MZmine2 software [(DOI)](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-11-395), the FeatureFinderMetabo algorithm implemented in openMS [(DOI)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3879626/) and CentWave as implemented in XCMS [(DOI)](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-504). You can change the selected peakpicking by setting the __peakpicking/algorithm__ to _ADAP_, _openMS_ or _CENTWAVE_
 
 Both peak picking includes two main steps, the construction of mass traces which detect peaks with a close mass in consecutive scans (traces_constructions section in _parameters.txt_) and chromatograms deconvolutions which detect chromatographic peaks along the mass traces (peaks_deconvolution section in _parameters.txt_). A lot of parameters are conceptually similar between the three algorithms. 
 
-As peakpicking algorithm typically includes a lot of parameters, SLAW includes parameter optimiziation. More details is given in [here](https://github.com/adelabriere/SLAW/wiki/Parameters_optimization)
+As peakpicking algorithm typically includes a lot of parameters, SLAW includes parameter optimization. More details is given [here](https://github.com/adelabriere/SLAW/wiki/Parameters_optimization)
 
 ### Parameters:
 
