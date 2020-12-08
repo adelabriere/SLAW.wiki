@@ -2,13 +2,15 @@ Ion annotation in SLAW is performed using an expanded version of the cliqueMS me
 
 parameters :
 * __polarity:__ (_String_) The polarity of the acquisition 'positive' or 'negative'
-* __adducts_negative:__ (_Strings_) A list of adducts, which can be used, also including fragment. It should be 'NONE' if the data is in negative mode only. 
+* __adducts_negative:__ (_Strings_) A list of adducts, which can be used, also including fragment. It should be 'NONE' if the data is in negative mode only. These adducts as well as all the others can be specified manually, as _[M+H]+_ or _[M+2H]2+_ for examples.
 * __main_adducts_negative__ (_Strings_) A list of the main adducts, which are the authorized annotation of the most intense peaks. It should be 'NONE' if the data is in negative mode only.
 * __adducts_positive:__ (_Strings_) See __adducts_negative__.
 * __main_adducts_positive:__ (_Strings_) See __main_adducts_negative__.
-* __dmz:__ (_Float_) Minimum mass tolerance used to annotations adducts and isotopes.
+* __dmz:__ (_Float_) Minimum mass tolerance used to annotate adducts and isotopes.
 * __max_charge:__ (_Integer_) The maximum number of charges allowed, used in both raw isotopic patterns extraction data and to dereplicate features.
 * __max_isotopes:__ (_Integer_) The maximum number of isotopic peaks detected, used in both raw isotopic patterns extraction data and to dereplicate features.
 * __min_filter:__ (_Integer_) The minimum number of detections of features for it to be annotated. This can speed up computations if needed.
 * __num_files:__ (_Integer_) The number of files used to generate EICs profile for ion annotations. This number should be at most 100 to avoid computational overhead.
-* __ppm:__ (_Float_) A ppm mass tolerance used to annotations adducts and isotopes.
+* __ppm:__ (_Float_) A ppm mass tolerance is used to annotate adducts and isotopes.
+
+
