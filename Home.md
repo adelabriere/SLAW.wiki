@@ -17,7 +17,7 @@ For a detailed description of the algorithm and softwares used in the different 
 * [Filtering](https://github.com/adelabriere/SLAW/wiki/Filtering)
 * [Ion annotation](https://github.com/adelabriere/SLAW/wiki/Ion-annotation)
 
-If you are a member of the Sauer/Zamboni/Zampieri lab some supplementary informations about the specific setup in the lab can be found here (TO COME).
+If you are a member of the Sauer/Zamboni/Zampieri lab some supplementary informations about the specific setup in the lab can be found in the wiki.
 
 Please report any issues of processing in the [issue ection](https://github.com/adelabriere/SLAW/issues)
 
