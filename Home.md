@@ -1,7 +1,7 @@
 Welcome to the SLAW wiki.
 ***
 
-The LCMS processing workflow is a containerized LC-MS processing workflow designed for efficient processing of large-scale metabolomics data. It also reduce the processing initialization fo the data in the data. This workflow can pass quickly from a set of mzML file to a set of processing 
+The LCMS processing workflow is a containerized LC-MS processing workflow designed for efficient processing of large-scale metabolomics data. It also reduces the processing initialization of the data in the data. This workflow can pass quickly from a set of mzML file to a set of processing 
 
 [[images/workflow.jpg | width=500px]]
 
@@ -17,9 +17,9 @@ For a detailed description of the algorithm and softwares used in the different 
 * [Filtering](https://github.com/adelabriere/SLAW/wiki/Filtering)
 * [Ion annotation](https://github.com/adelabriere/SLAW/wiki/Ion-annotation)
 
-If you are a member of the Sauer/Zamboni/Zampieri lab some supplementary informations about the specific setup in the lab can be found in the wiki.
+If you are a member of the Sauer/Zamboni/Zampieri lab some supplementary information about the specific setup in the lab can be found in the wiki.
 
-Please report any issues of processing in the [issue ection](https://github.com/adelabriere/SLAW/issues)
+Please report any issues of processing in the [issues section](https://github.com/adelabriere/SLAW/issues)
 
 Good processing,
 Alexis
