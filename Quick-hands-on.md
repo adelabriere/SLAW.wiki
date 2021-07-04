@@ -6,7 +6,7 @@ To quickly process some LC-MS you need to accomplish the following steps:
     3. Pull the workflow from the DockerHub `docker pull adelabriere/slaw:stable`
 
 
-2. __Pick your demo data:__ Some demo data are provided here (https://github.com/adelabriere/SLAW/tree/master/test/mzML). If you want to pick your own data, go to step 3. If not you can jump to step 4.
+2. __Pick your demo data:__ Some demo data are provided here (https://github.com/adelabriere/SLAW/tree/master/test_data/mzML.zip). If you want to pick your own data, go to step 3. If not you can jump to step 4.
 
 3. __Format your inputs__ (Optional do only if you use your own data) 
 
